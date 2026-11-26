@@ -13,6 +13,7 @@
 [![PRISM Engine: v3.0](https://img.shields.io/badge/PRISM%20Engine-v3.0-6C5CE7?style=for-the-badge&logo=blueprint&logoColor=white)](#-pillar-4-prism-study--execution-engine-v3)
 [![LinkedIn Virality: Global](https://img.shields.io/badge/LinkedIn%20Virality-Global%20Algorithm-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#-pillar-5-the-ultimate-guide-to-linkedin-global-virality)
 [![Security Lab: WSL2 + Kali](https://img.shields.io/badge/Security%20Lab-WSL2%20%2B%20Kali-blueviolet?style=for-the-badge&logo=kalilinux&logoColor=white)](#-pillar-6-the-complete-guide-to-wsl2-kali-linux--win-kex-gui)
+[![Memory Science: Spaced Repetition](https://img.shields.io/badge/Memory%20Science-Spaced%20Repetition-2A9D9F?style=for-the-badge&logo=anki&logoColor=white)](#-pillar-7-spaced-repetition--the-ebbinghaus-forgetting-curve)
 [![Sponsor SagarBiswas-MultiHAT on Polar.sh](https://img.shields.io/badge/Sponsor-Polar.sh-0062FF?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://buy.polar.sh/polar_cl_I7DT5UQNUs1Qjb4VrFYOiRA2nkb3RVVUJCnjr3o5SGK)
 
 <br>
@@ -34,6 +35,7 @@
 [PRISM Routine](#-pillar-4-prism-study--execution-engine-v3) •
 [LinkedIn Virality](#-pillar-5-the-ultimate-guide-to-linkedin-global-virality) •
 [Kali Linux Lab](#-pillar-6-the-complete-guide-to-wsl2-kali-linux--win-kex-gui) •
+[Spaced Repetition](#-pillar-7-spaced-repetition--the-ebbinghaus-forgetting-curve) •
 [Quick Navigator](#-quick-navigator-which-guide-do-you-need) •
 [All Files](#-complete-survival-kit-catalog) •
 [Dual Licensing](#-licensing-intellectual-property--anti-theft-terms) •
@@ -46,7 +48,7 @@
 
 ## 🌟 What is the Developer Survival Kit?
 
-The **Developer Survival Kit** is a curated, open-source battle-tested knowledge repository authored by **Sagar Biswas ([@SagarBiswas-MultiHAT](https://github.com/SagarBiswas-MultiHAT))**. It provides clear, actionable answers to six of the most critical questions faced by developers, students, and independent creators:
+The **Developer Survival Kit** is a curated, open-source battle-tested knowledge repository authored by **Sagar Biswas ([@SagarBiswas-MultiHAT](https://github.com/SagarBiswas-MultiHAT))**. It provides clear, actionable answers to seven of the most critical questions faced by developers, students, and independent creators:
 
 1. **How do I host web apps and portfolios 24/7 without paying $20 to $50 monthly or dealing with slow 50-second cold starts?**
 2. **Which open-source license actually protects my code and roadmaps from being stolen or repackaged into paid courses, while maximizing GitHub stars?**
@@ -54,6 +56,7 @@ The **Developer Survival Kit** is a curated, open-source battle-tested knowledge
 4. **How do I structure a 9+ hour daily study and technical execution schedule to master complex computer science topics and cybersecurity in 60 days?**
 5. **How do I share technical projects on LinkedIn to trigger global virality, overcome local timezone traps from South Asia (GMT+6), and drive organic stars and traffic to my GitHub repositories?**
 6. **How do I build a bare-metal, GPU-accelerated Kali Linux penetration testing lab on Windows using WSL2 and Win-KeX without the heavy performance lag of traditional virtual machines?**
+7. **How do I retain complex technical concepts long-term instead of forgetting most of what I study within the first few days?**
 
 Every guide in this repository is built on empirical testing, verified against live platform documentation, and updated continuously for the 2026 developer ecosystem.
 
@@ -72,6 +75,7 @@ If you are new to this survival kit, use this 10-second directory to find the ex
 | 📚 **"I need a high-intensity study & work routine"** | [routine_study.md](./routine_study.md) | The PRISM methodology: 7h sleep anchor, 9h deep work, 5-subject cyclic rotation (~40h/subject), and a 4-stage cybersecurity progression. | ~15 min |
 | 🌍 **"I want my technical projects to go viral globally"** | [linkedin_global_virality_guide.md](./linkedin_global_virality_guide.md) | LinkedIn algorithm breakdown (Dwell Time, comment threads), overcoming the GMT+6 timezone trap, first-comment funnel, and driving GitHub stars. | ~15 min |
 | 🐉 **"I want a high-performance Kali security lab on Windows"** | [WSL2-Kali-Setup-Guide.md](./WSL2-Kali-Setup-Guide.md) | Zero-overhead WSL2 setup, Win-KeX GUI (Window, Seamless, ESM), vGPU acceleration, debconf prompts, and TigerVNC 10053 fixes. | ~15 min |
+| 🧠 **"I want to retain complex concepts long-term"** | [spaced_repetition_guide.md](./spaced_repetition_guide.md) ([বাংলা](./spaced_repetition_guide_bangla.md)) | Full 30-day Ebbinghaus forgetting curve (Days 1, 3, 7, 14, 30), 70% review trigger, Active Recall methods, exponential stability math, and Python plot script. | ~10 min |
 | 🥗 **"I want a daily nutrition plan for high focus"** | [routine_eating.md](./routine_eating.md) | দৈনিক খাবারের রুটিন: Personal daily nutritional discipline plan in Bengali, designed to sustain energy for 9+ hours of deep technical work. | ~8 min |
 
 ---
@@ -79,7 +83,7 @@ If you are new to this survival kit, use this 10-second directory to find the ex
 <a id="-complete-survival-kit-catalog"></a><a id="complete-survival-kit-catalog"></a><a id="-complete-vault-catalog"></a><a id="complete-vault-catalog"></a>
 ## 📂 Complete Survival Kit Catalog
 
-All research guides, execution routines, and documents are stored in the repository root for immediate access:
+All research guides, execution routines, and supporting assets are indexed below for immediate access:
 
 | File | Domain | Target Audience | Primary Focus |
 | :--- | :--- | :--- | :--- |
@@ -93,6 +97,10 @@ All research guides, execution routines, and documents are stored in the reposit
 | [WSL2-Kali-Setup-Guide.md](./WSL2-Kali-Setup-Guide.md) | 🐉 Security Environments | Security Researchers, Pen Testers, Students | WSL2 + Kali Linux + Win-KeX GUI, vGPU/CUDA acceleration, debconf installer prompts, TigerVNC error recovery |
 | [routine_eating.md](./routine_eating.md) | 🥗 Cognitive Health | Independent Learners | দৈনিক খাবারের রুটিন: Daily nutritional fuel plan for mental focus and endurance |
 | [routine_eating.docx](./routine_eating.docx) | 📄 Document (Bengali) | Independent Learners | Formatted Word document edition of the daily nutrition routine |
+| [spaced_repetition_guide.md](./spaced_repetition_guide.md) | 🧠 Cognitive Retention | Students, Engineers, Researchers | 30-day Ebbinghaus forgetting curve, 1-3-7-14-30 review intervals, 70% threshold, Active Recall, and stability math |
+| [spaced_repetition_guide_bangla.md](./spaced_repetition_guide_bangla.md) | 🧠 Cognitive Retention (Bengali) | Bengali-Speaking Students & Engineers | বাংলায় সম্পূর্ণ Spaced Repetition নির্দেশিকা, গাণিতিক উদাহরণ ও পুনরালোচনা কৌশলসহ |
+| [assets/spaced-repetition.py](./assets/spaced-repetition.py) | 📊 Visualization Script (Python) | Developers, Data Visualizers | Reproducible Matplotlib script generating the 300 DPI forgetting curve with mathematical & text-overlap verification |
+| [assets/spaced-repetition.png](./assets/spaced-repetition.png) | 🖼️ Visual Reference | All Readers | 30-day Ebbinghaus forgetting curve diagram showing active retention (100% to 70%) vs unreviewed decay trajectories |
 | [LICENSE](./LICENSE) | ⚖️ Software License | Developers, Open-Source Users | Permissive MIT License covering all executable code, scripts, curl snippets, and configurations |
 | [LICENSE-DOCS](./LICENSE-DOCS) | 🛡️ Content License | Writers, Educators, Researchers | CC BY-SA 4.0 license covering all research notes, guides, roadmaps, and diagrams with anti-theft terms |
 | [.github/CONTRIBUTING.md](./.github/CONTRIBUTING.md) | 🤝 Community | Open-Source Contributors | Guidelines for submitting data corrections, regional research, and new playbooks |
@@ -134,6 +142,7 @@ flowchart TD
     %% Execution Branch
     Execution --> F_Study["📅 <code>routine_study.md</code><br/>▪ PRISM Daily Engine (7h Sleep Anchor + 9h Deep Work)<br/>▪ 5-Subject Cyclic Rotation (~40h Immersion per Topic)<br/>▪ 4-Stage Practical Cybersecurity Roadmap"]
     Execution --> F_StudyDocs["📑 Companion Study Documents<br/>▪ <code>routine_study.docx</code> (Formatted Word Edition)<br/>▪ <code>routine_study_(Bangla).docx</code> (Bengali Edition)"]
+    Execution --> F_Spaced["🧠 <code>spaced_repetition_guide.md</code> & <code>_bangla.md</code><br/>▪ 30-Day Forgetting Curve (Days 1, 3, 7, 14, 30)<br/>▪ 70% Review Trigger & Active Recall Protocol<br/>▪ <code>assets/spaced-repetition.py</code> & <code>.png</code>"]
     Execution --> F_Eating["🥗 <code>routine_eating.md</code> & <code>routine_eating.docx</code><br/>▪ দৈনিক খাবারের রুটিন: High-Focus Daily Nutrition Plan<br/>▪ Sustained Cognitive Energy for 9+ Hours Deep Technical Work"]
 
     %% Governance Branch
@@ -142,7 +151,7 @@ flowchart TD
 
 ---
 
-## 📚 Deep Dives: The Six Flagship Research Pillars
+## 📚 Deep Dives: The Seven Flagship Research Pillars
 
 <a id="-pillar-1-the-complete-guide-to-free-full-stack-web-hosting-2026"></a><a id="pillar-1-the-complete-guide-to-free-full-stack-web-hosting-2026"></a>
 ### 🌐 Pillar 1: The Complete Guide to Free Full-Stack Web Hosting (2026)
@@ -268,6 +277,37 @@ Running security distributions inside heavy virtual machines like VirtualBox or 
 * **WSL2 Memory Caps (.wslconfig):** Preventing resource exhaustion by configuring strict memory, processor, and swap envelopes in your host profile.
 
 👉 **[Read the Full WSL2 Kali Linux Setup Guide →](./WSL2-Kali-Setup-Guide.md)**
+
+---
+
+<a id="-pillar-7-spaced-repetition--the-ebbinghaus-forgetting-curve"></a><a id="pillar-7-spaced-repetition--the-ebbinghaus-forgetting-curve"></a>
+### 🧠 Pillar 7: Spaced Repetition & the Ebbinghaus Forgetting Curve
+
+*Files:* [`spaced_repetition_guide.md`](./spaced_repetition_guide.md) (English) • [`spaced_repetition_guide_bangla.md`](./spaced_repetition_guide_bangla.md) (বাংলা) • [`assets/spaced-repetition.py`](./assets/spaced-repetition.py)  
+*Audience:* Computer Science Students, Software Engineers, Cybersecurity Researchers, Lifelong Learners
+
+Learning a complex concept once is rarely enough to keep it. Without active reinforcement, unreviewed memory drops to `70%` in just 1 day and `8.2%` by Day 7. This playbook explains the science and mathematics behind **Spaced Repetition**, showing how short, deliberate Active Recall sessions at expanding intervals (`Days 1, 3, 7, 14, and 30`) continuously reset recall right at the `70%` threshold and flatten long-term forgetting.
+
+#### Key Highlights & Blueprints
+* **Every Graph Element Decoded:** Clear walkthrough of the 30-day forgetting curve (`assets/spaced-repetition.png`), covering the `70%` review trigger line, solid teal active retention curves, vertical recall resets, and faded grey decay trajectories when reviews are skipped.
+* **Post-Day 30 Expansion & Recovery:** How to extend intervals cleanly past the 30-day milestone (`Day 60` -> `Day 120` -> `Day 240` -> `Day 365+`), scale gaps by `1.5x` or `2x` based on recall effort, and recover smoothly if a review is missed.
+* **Active Recall Over Passive Rereading:** Actionable methods including closed-book brain dumps, atomic flashcards (Anki), teaching concepts out loud, and applying knowledge through fresh practice problems.
+* **Reproducible Exponential Decay Model:** Complete explanation of $R(t) = 100 \cdot e^{-(t - t_0)/S}$, where $k = -\ln(0.70) \approx 0.3567$ and stability $S = \Delta t / k$ scales from `2.80` days to `84.11` days, backed by [`assets/spaced-repetition.py`](./assets/spaced-repetition.py).
+
+<div align="center">
+
+| Stage | Review Day | Gap | Stability ($S$) | Active Retention Path |
+| :--- | :---: | :---: | :---: | :--- |
+| **First learned** | Day 0 | - | `2.80` days | `100%` to `70%` (Day 1) |
+| **Review 1** | Day 1 | 1 day | `5.61` days | `100%` to `70%` (Day 3) |
+| **Review 2** | Day 3 | 2 days | `11.21` days | `100%` to `70%` (Day 7) |
+| **Review 3** | Day 7 | 4 days | `19.63` days | `100%` to `70%` (Day 14) |
+| **Review 4** | Day 14 | 7 days | `44.86` days | `100%` to `70%` (Day 30) |
+| **Review 5** | Day 30 | 16 days | `84.11` days | `100%` to `70%` (Day 60) |
+
+</div>
+
+👉 **[Read the English Spaced Repetition Guide →](./spaced_repetition_guide.md)** • **[বাংলা নির্দেশিকা পড়ুন →](./spaced_repetition_guide_bangla.md)** • **[View 30-Day Chart](./assets/spaced-repetition.png)**
 
 ---
 
