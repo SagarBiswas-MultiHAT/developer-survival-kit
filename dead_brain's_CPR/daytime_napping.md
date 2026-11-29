@@ -2,7 +2,7 @@
 
 A well-timed daytime nap is one of the fastest tools for restoring alertness, protecting memory consolidation, and reducing fatigue. Whether a nap leaves you energized or sluggish depends almost entirely on **duration**, **sleep stage upon waking**, and **circadian timing**.
 
-![How Long to Nap](assets/daytime_napping_is_amazing.png)
+![How Long to Nap](../assets/daytime_napping_is_amazing.png)
 
 *Source: [Why Daytime Napping is Amazing for YOU!](https://www.familychiroplus.com/why-daytime-napping-is-amazing-for-you) (Family Chiropractic Plus), featuring the "How Long to Nap" duration framework.*
 

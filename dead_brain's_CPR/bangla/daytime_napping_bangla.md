@@ -2,7 +2,7 @@
 
 সঠিক সময়ে দিনের বেলায় একটি সংক্ষিপ্ত ঘুম বা nap সতর্কতা ফেরাতে, স্মৃতি সংরক্ষণে এবং ক্লান্তি কমাতে অত্যন্ত কার্যকর ভূমিকা রাখতে পারে। তবে একটি nap আপনাকে সতেজ করবে নাকি আরও ঝিমুনি আনবে, তা প্রায় সম্পূর্ণভাবে নির্ভর করে **সময়কাল**, **জেগে ওঠার সময়কার ঘুমের ধাপ** এবং **দিনের কোন সময়ে ঘুমাচ্ছেন** তার ওপর।
 
-![How Long to Nap](assets/daytime_napping_is_amazing.png)
+![How Long to Nap](../../assets/daytime_napping_is_amazing.png)
 
 *উৎস: [Why Daytime Napping is Amazing for YOU!](https://www.familychiroplus.com/why-daytime-napping-is-amazing-for-you) (Family Chiropractic Plus), যেখানে "How Long to Nap" সময়কাল কাঠামোটি উপস্থাপন করা হয়েছে।*
 

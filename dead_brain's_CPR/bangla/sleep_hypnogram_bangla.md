@@ -2,7 +2,7 @@
 
 **Hypnogram** হলো polysomnography (ঘুমের পরীক্ষায় প্রাপ্ত তথ্য) থেকে তৈরি একটি সময়ভিত্তিক রেখাচিত্র, যা পুরো ঘুমের সময়ে ঘুমের বিভিন্ন ধাপ দেখায়। এর মাধ্যমে **sleep architecture** বোঝা যায়: অর্থাৎ ঘুম শুরু হওয়ার পর থেকে সকালে জেগে ওঠা পর্যন্ত মস্তিষ্ক কীভাবে NREM ঘুম, REM sleep এবং সংক্ষিপ্ত জাগরণের (awakening) ধাপগুলোর মধ্য দিয়ে পর্যায়ক্রমে আবর্তিত হয়।
 
-![Sleep Hypnogram](assets/sleep_hypnogram.png)
+![Sleep Hypnogram](../../assets/sleep_hypnogram.png)
 
 *চিত্রের উৎস: [File:Sleep Hypnogram.svg](https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg) (CC BY-SA 3.0 / GFDL, `Hypnogramme.svg` অবলম্বনে RazerM কর্তৃক তৈরি), যা [দ্রুত চোখের চলাচলের ঘুম - উইকিপিডিয়া](https://bn.wikipedia.org/wiki/%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A7%81%E0%A6%A4_%E0%A6%9A%E0%A7%8B%E0%A6%96%E0%A7%87%E0%A6%B0_%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2%E0%A7%87%E0%A6%B0_%E0%A6%98%E0%A7%81%E0%A6%AE) এবং [Rapid eye movement sleep - Wikipedia](https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep) নিবন্ধে ব্যবহৃত হয়েছে।*
 

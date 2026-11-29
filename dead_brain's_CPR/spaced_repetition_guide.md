@@ -2,7 +2,7 @@
 
 Learning something once is rarely enough to keep it. Without regular reinforcement, your brain naturally sheds unused information, often losing most of a new topic within the first few days. **Spaced repetition** counters this drop by scheduling short, deliberate review sessions at expanding intervals, catching each memory right before it fades and transferring it into long-term storage.
 
-![Ebbinghaus Forgetting Curve with Spaced Repetition (30-Day Full Cycle)](./assets/spaced-repetition.png)
+![Ebbinghaus Forgetting Curve with Spaced Repetition (30-Day Full Cycle)](../assets/spaced-repetition.png)
 
 *Full-cycle 30-day forgetting curve generated via [`assets/spaced-repetition.py`](./assets/spaced-repetition.py), showing active retention curves across five review sessions (Days 1, 3, 7, 14, and 30) alongside unreviewed decay trajectories.*
 

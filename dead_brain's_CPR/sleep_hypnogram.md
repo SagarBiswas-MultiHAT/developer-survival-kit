@@ -2,7 +2,7 @@
 
 A **hypnogram** is a chronological graph generated from polysomnography (sleep study) data that plots sleep stages across a sleep episode. It reveals **sleep architecture**: how the brain cycles through non-rapid eye movement (NREM) sleep, rapid eye movement (REM) sleep, and brief awakenings from lights-out to morning wake-up.
 
-![Sleep Hypnogram](assets/sleep_hypnogram.png)
+![Sleep Hypnogram](../assets/sleep_hypnogram.png)
 
 *Image source: [File:Sleep Hypnogram.svg](https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg) (CC BY-SA 3.0 / GFDL, created by RazerM from `Hypnogramme.svg`), featured on [Rapid eye movement sleep - Wikipedia](https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep).*
 

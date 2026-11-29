@@ -2,7 +2,7 @@
 
 কোনো বিষয় একবার পড়লেই তা স্থায়ীভাবে মনে থাকে না। নিয়মিত ঝালিয়ে না নিলে মস্তিষ্ক অপ্রয়োজনীয় তথ্য স্বাভাবিকভাবেই মুছে ফেলে, এবং অনেক সময় নতুন শেখা বিষয়ের বড় অংশই প্রথম কয়েক দিনের মধ্যে হারিয়ে যায়। **Spaced repetition** এই ভুলে যাওয়ার প্রবণতা প্রতিরোধ করে: এটি ক্রমবর্ধমান সময়ের ব্যবধানে সংক্ষিপ্ত ও সুপরিকল্পিত review session নির্ধারণ করে, যাতে স্মৃতি মুছে যাওয়ার ঠিক আগেই সেটিকে ধরে দীর্ঘমেয়াদি স্মৃতিভাণ্ডারে স্থানান্তর করা যায়।
 
-![Ebbinghaus Forgetting Curve with Spaced Repetition (30-Day Full Cycle)](./assets/spaced-repetition.png)
+![Ebbinghaus Forgetting Curve with Spaced Repetition (30-Day Full Cycle)](../../assets/spaced-repetition.png)
 
 *[`assets/spaced-repetition.py`](./assets/spaced-repetition.py) দিয়ে তৈরি 30 দিনের পূর্ণ cycle এর forgetting curve, যেখানে 5টি review session (Day 1, 3, 7, 14, এবং 30) জুড়ে সক্রিয় স্মৃতি ধরে রাখার রেখা এবং review ছাড়া স্মৃতি ক্ষয়ের রেখা একসাথে দেখানো হয়েছে।*
 
