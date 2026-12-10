@@ -2,7 +2,13 @@
 
 A well-timed daytime nap is one of the fastest tools for restoring alertness, protecting memory consolidation, and reducing fatigue. Whether a nap leaves you energized or sluggish depends almost entirely on **duration**, **sleep stage upon waking**, and **circadian timing**.
 
-![How Long to Nap](../assets/daytime_napping_is_amazing.png)
+<div align="center">
+<table><tr><td>
+
+<img src="../assets/daytime_napping_is_amazing.webp" alt="How Long to Nap" width="1000"/>
+
+</td></tr></table>
+</div>
 
 *Source: [Why Daytime Napping is Amazing for YOU!](https://www.familychiroplus.com/why-daytime-napping-is-amazing-for-you) (Family Chiropractic Plus), featuring the "How Long to Nap" duration framework.*
 
@@ -24,7 +30,7 @@ The infographic breaks daytime napping into four benchmark lengths (`10 to 20`, 
 | **90 minutes** | Full cycle (`N1 -> N2 -> N3 -> REM`) | **Low** (waking near cycle completion) | **Procedural memory**, emotional regulation, creativity, deep fatigue recovery | Severe sleep debt, shift work, or creative/skill-heavy days |
 
 #### 10 to 20 Minutes: The Power Nap
-- **What the graphic says:** Ideal for boosting alertness and energy because it restricts sleep to lighter NREM stages, making it easy to get moving immediately after waking (note that the infographic contains a minor phrasing typo, "lift the ground running," meaning "hit the ground running").
+- **What the graphic says:** Ideal for boosting alertness and energy because it restricts sleep to lighter NREM stages, making it easier to hit the ground running after waking up.
 - **Why it works:** Staying in `N1` and early `N2` clears a portion of accumulated **adenosine** (chemical sleep pressure) without allowing the brain to sink into deep delta-wave slow-wave sleep (`N3`). Because there is no deep SWS to interrupt, **sleep inertia is minimal or absent**.
 - **Research backing:** In a landmark 1994 report (**NASA Technical Memorandum 108839**, Ames Research Center), Dr. Mark Rosekind and colleagues gave long-haul airline pilots a 40-minute planned cockpit rest window. On average, pilots fell asleep in ~5.6 minutes and slept **25.8 (~26) minutes**, achieving a **34% improvement in task performance**, a **54% improvement in physiological alertness**, and substantially fewer microsleeps during landing compared with non-napping crews.
 
@@ -37,7 +43,7 @@ The infographic breaks daytime napping into four benchmark lengths (`10 to 20`, 
 - **Why it works (and the trade-off):** Deep `N3` sleep facilitates hippocampal-neocortical memory replay, stabilizing newly learned **declarative memory** (facts, vocabulary, conceptual material). However, 60 minutes typically terminates right in the middle of deep SWS, making post-nap grogginess (30 to 60+ minutes of sleep inertia) likely if an alarm cuts it off there.
 
 #### 90 Minutes: The Full Sleep Cycle
-- **What the graphic says:** Spans a complete cycle of light sleep, deep sleep, and **REM sleep** (dreaming stage), improving **emotional and procedural memory** (such as riding a bike or playing piano) and **creativity**, while typically avoiding sleep inertia.
+- **What the graphic says:** Spans a complete cycle of light sleep, deep sleep, and **REM sleep** (dreaming stage), improving **emotional and procedural memory** (such as riding a bike or playing the piano) and **creativity**, while typically avoiding sleep inertia.
 - **Why it works:** Adult ultradian sleep cycles average roughly **90 minutes** (typical range ~70 to 110 minutes). Emerging near the end of a full cycle means you awaken from lighter sleep or the end of REM rather than deep `N3` SWS. That reduces sleep inertia while capturing both SWS (declarative recovery) and REM (skill consolidation, emotional calibration, and associative creativity, highlighted in Dr. Sara Mednick's nap research).
 
 ---
@@ -79,7 +85,7 @@ As noted in *Why Daytime Napping is Amazing for YOU!*, adult napping is a normal
 
 #### Documented Benefits vs. Epidemiological Caveats
 - **Acute benefits in healthy adults:** Controlled lab and field studies confirm improvements in vigilance, reaction speed, short-term/declarative memory, procedural motor learning, mood, and stress-hormone regulation (including buffering cortisol spikes after restricted nighttime sleep).
-- **The >60-minute daily nap caveat in population studies:** Large observational meta-analyses consistently report a J-shaped or U-shaped pattern: short naps (<=30 to 60 minutes) carry little or no added risk, whereas habitual daily naps **longer than 60 minutes** correlate with roughly a **30% higher incidence of cardiovascular events** and elevated all-cause mortality in cohort datasets.
+- **The >60-minute daily nap caveat in population studies:** Large observational meta-analyses consistently report a J-shaped or U-shaped pattern: short naps (<=30 to 60 minutes) carry little or no added risk, whereas habitual daily naps **longer than 60 minutes** correlate with roughly a **30% higher risk of all-cause mortality** and **~34% higher cardiovascular disease risk** in cohort datasets.
   - **Why correlation does not mean causation here:** Researchers largely attribute much of this signal to **reverse causation** and **underlying comorbidities**. Conditions such as obstructive sleep apnea (OSA), metabolic syndrome/insulin resistance, systemic inflammation, or early cardiovascular/neurodegenerative illness degrade nighttime sleep and cause severe daytime fatigue, compelling people to take long daily naps. Still, routinely sleeping >60 minutes in the afternoon can also fragment nighttime sleep and trigger abrupt blood-pressure surges upon waking from heavy sleep inertia.
 - **When to skip napping:** If you struggle with **chronic insomnia** (trouble falling asleep or staying asleep at night), avoiding daytime naps helps maximize nighttime Process S sleep drive, unless a brief tactical nap is required for immediate safety (such as before driving).
 
@@ -107,7 +113,7 @@ Validated by **Louise Reyner and Jim Horne (1997, *Psychophysiology*)** at Lough
 *(Only use a coffee nap in the early afternoon; taking caffeine within 8 to 10 hours of bedtime can impair nighttime `N3` slow-wave sleep.)*
 
 ### 4. Optimize Posture and Environment
-- **For a 10-to-20-minute power nap:** Resting semi-reclined (on a sofa or reclined chair, as pictured in `daytime_napping_is_amazing.png` or the *Family Chiropractic Plus* car-seat example) makes it comfortable enough to doze in `N1`/`N2` while discouraging deep `N3` sinking.
+- **For a 10-to-20-minute power nap:** Resting on a sofa (as pictured in `daytime_napping_is_amazing.webp`) or in a semi-reclined chair (like the *Family Chiropractic Plus* car-seat example) makes it comfortable enough to doze in `N1`/`N2` while discouraging deep `N3` sinking.
 - **For a 90-minute full cycle:** A dark, cool, quiet bed with an eye mask and phone on Do Not Disturb supports uninterrupted transition through `N3` and `REM`.
 - **Always use a timer:** Relying on natural waking during a midday fatigue dip frequently leads to overshooting into a groggy 45-minute nap.
 
@@ -120,8 +126,8 @@ Validated by **Louise Reyner and Jim Horne (1997, *Psychophysiology*)** at Lough
 
 ## References
 - [Why Daytime Napping is Amazing for YOU! - Family Chiropractic Plus](https://www.familychiroplus.com/why-daytime-napping-is-amazing-for-you)
-- [NASA Technical Memorandum 108839 (Rosekind et al., 1994): Effects of Planned Cockpit Rest on Crew Performance and Alertness in Long-Haul Operations - NASA NTRS](https://ntrs.nasa.gov/)
-- [Suppression of sleepiness in drivers: combination of caffeine with a short nap (Reyner & Horne, 1997, *Psychophysiology* via PubMed)](https://pubmed.ncbi.nlm.nih.gov/9402801/)
+- [NASA Technical Memorandum 108839 (Rosekind et al., 1994): Effects of Planned Cockpit Rest on Crew Performance and Alertness in Long-Haul Operations - NASA NTRS](https://ntrs.nasa.gov/citations/19950006379)
+- [Suppression of sleepiness in drivers: combination of caffeine with a short nap (Reyner & Horne, 1997, *Psychophysiology* via PubMed)](https://pubmed.ncbi.nlm.nih.gov/9401427/)
 - [Sleep - Wikipedia](https://en.wikipedia.org/wiki/Sleep)
 - [Nap - Wikipedia](https://en.wikipedia.org/wiki/Nap)
 - [Sleep inertia - Wikipedia](https://en.wikipedia.org/wiki/Sleep_inertia)

@@ -2,7 +2,13 @@
 
 সঠিক সময়ে দিনের বেলায় একটি সংক্ষিপ্ত ঘুম বা nap সতর্কতা ফেরাতে, স্মৃতি সংরক্ষণে এবং ক্লান্তি কমাতে অত্যন্ত কার্যকর ভূমিকা রাখতে পারে। তবে একটি nap আপনাকে সতেজ করবে নাকি আরও ঝিমুনি আনবে, তা প্রায় সম্পূর্ণভাবে নির্ভর করে **সময়কাল**, **জেগে ওঠার সময়কার ঘুমের ধাপ** এবং **দিনের কোন সময়ে ঘুমাচ্ছেন** তার ওপর।
 
-![How Long to Nap](../../assets/daytime_napping_is_amazing.png)
+<div align="center">
+<table><tr><td>
+
+<img src="../../assets/daytime_napping_is_amazing_bangla.jpeg" alt="দিনের বেলা কতক্ষণ ঘুমাবেন (How Long to Nap)" width="1000"/>
+
+</td></tr></table>
+</div>
 
 *উৎস: [Why Daytime Napping is Amazing for YOU!](https://www.familychiroplus.com/why-daytime-napping-is-amazing-for-you) (Family Chiropractic Plus), যেখানে "How Long to Nap" সময়কাল কাঠামোটি উপস্থাপন করা হয়েছে।*
 
@@ -24,7 +30,7 @@
 | **90 মিনিট** | পূর্ণ চক্র (`N1 -> N2 -> N3 -> REM`) | **কম** (চক্রের শেষ প্রান্তে জাগার কারণে) | **Procedural memory**, আবেগীয় ভারসাম্য, সৃজনশীলতা ও গভীর ক্লান্তি দূর | বড় sleep debt পুষিয়ে নেওয়া, shift work বা সৃজনশীল ও দক্ষতাভিত্তিক কাজের দিনে |
 
 #### 10 থেকে 20 মিনিট: Power Nap
-- **চিত্রে যা বলা হয়েছে:** সতর্কতা ও শক্তি বাড়াতে এটি সবচেয়ে আদর্শ, কারণ এই সময়কাল ঘুমকে NREM ঘুমের হালকা ধাপগুলোর মধ্যে সীমাবদ্ধ রাখে এবং ঘুম ভাঙার পরপরই সক্রিয়ভাবে কাজে নামা সহজ করে (উল্লেখ্য, মূল চিত্রে ইংরেজি বাক্যে "lift the ground running" নামে একটি ছাপার ভুল রয়েছে, যার প্রকৃত অর্থ "hit the ground running")।
+- **চিত্রে যা বলা হয়েছে:** সতর্কতা ও শক্তি বাড়াতে এটি সবচেয়ে আদর্শ, কারণ এই সময়কাল ঘুমকে NREM ঘুমের হালকা ধাপগুলোর মধ্যে সীমাবদ্ধ রাখে এবং ঘুম থেকে উঠেই সহজে কাজে লেগে পড়া সহজ করে।
 - **বৈজ্ঞানিক ব্যাখ্যা:** N1 ও শুরুর N2 ধাপে থাকার ফলে মস্তিষ্কে জমে থাকা **adenosine** (ঘুমের রাসায়নিক চাপ) কিছুটা কমে যায়, অথচ ঘুম গভীর delta তরঙ্গের slow-wave sleep (N3) পর্যন্ত পৌঁছায় না। গভীর SWS ভেঙে না যাওয়ায় **sleep inertia প্রায় থাকেই না**।
 - **গবেষণার প্রমাণ:** **NASA Ames Research Center** এর 1994 সালের একটি সুপরিচিত গবেষণায় (**NASA Technical Memorandum 108839**), Dr. Mark Rosekind ও তাঁর সহকর্মীরা দূরপাল্লার বিমানের বৈমানিকদের 40 মিনিটের একটি পরিকল্পিত বিশ্রামের সুযোগ দেন। গড়ে বৈমানিকেরা ~5.6 মিনিটে ঘুমিয়ে পড়েন এবং **25.8 (প্রায় 26) মিনিট** ঘুমান। এতে বিশ্রাম না নেওয়া দলের তুলনায় তাঁদের **task performance 34% বৃদ্ধি পায়**, **physiological alertness 54% বৃদ্ধি পায়**, এবং অবতরণের গুরুত্বপূর্ণ সময়ে microsleep উল্লেখযোগ্যভাবে কমে যায়।
 
@@ -79,7 +85,7 @@
 
 #### প্রমাণিত উপকারিতা বনাম দীর্ঘ nap সম্পর্কিত গবেষণার সতর্কতা
 - **সুস্থ প্রাপ্তবয়স্কদের তাৎক্ষণিক উপকারিতা:** নিয়ন্ত্রিত গবেষণায় দেখা গেছে, সঠিক দৈর্ঘ্যের nap মনোযোগ, প্রতিক্রিয়ার গতি, declarative ও procedural স্মৃতি, মেজাজ এবং মানসিক চাপের hormone (যেমন রাতের ঘুম কম হলে বেড়ে যাওয়া cortisol) নিয়ন্ত্রণে সহায়তা করে।
-- **জনসংখ্যাভিত্তিক গবেষণায় >60 মিনিট দৈনিক nap নিয়ে সতর্কতা:** বৃহৎ পর্যবেক্ষণমূলক meta-analysis এ একটি J-shaped বা U-shaped প্রবণতা দেখা যায়: সংক্ষিপ্ত nap (<=30 থেকে 60 মিনিট) সাধারণত নিরাপদ বা নিরপেক্ষ, কিন্তু প্রতিদিন নিয়মিত **60 মিনিটের বেশি** ঘুমানোর অভ্যাসের সাথে cardiovascular ঘটনার প্রায় **30% বাড়তি ঝুঁকি** এবং সামগ্রিক মৃত্যুহার বৃদ্ধির পরিসংখ্যানগত সম্পর্ক পাওয়া গেছে।
+- **জনসংখ্যাভিত্তিক গবেষণায় >60 মিনিট দৈনিক nap নিয়ে সতর্কতা:** বৃহৎ পর্যবেক্ষণমূলক meta-analysis এ একটি J-shaped বা U-shaped প্রবণতা দেখা যায়: সংক্ষিপ্ত nap (<=30 থেকে 60 মিনিট) সাধারণত নিরাপদ বা নিরপেক্ষ, কিন্তু প্রতিদিন নিয়মিত **60 মিনিটের বেশি** ঘুমানোর অভ্যাসের সাথে সামগ্রিক মৃত্যুহারের প্রায় **30% বাড়তি ঝুঁকি** এবং cardiovascular রোগের প্রায় **34% বাড়তি ঝুঁকির** পরিসংখ্যানগত সম্পর্ক পাওয়া গেছে।
   - **এখানে সম্পর্ক মানেই কারণ নয় (Reverse Causation):** গবেষকেরা এর বড় অংশকে **reverse causation** এবং **অন্তর্নিহিত রোগের (comorbidities)** প্রভাব হিসেবে দেখেন। যেমন obstructive sleep apnea (OSA), metabolic syndrome বা insulin resistance, systemic inflammation, কিংবা অশনাক্তকৃত হৃদ্‌রোগ বা স্নায়বিক সমস্যা রাতের ঘুম নষ্ট করে ও দিনে তীব্র ক্লান্তি তৈরি করে, যার ফলেই মানুষ দিনে দীর্ঘ সময় ঘুমাতে বাধ্য হয়। তবে সুস্থ মানুষের ক্ষেত্রেও নিয়মিত দুপুরের 60+ মিনিটের ঘুম রাতের ঘুম ভেঙে দেওয়া ও ভারী sleep inertia থেকে জাগার সময় রক্তচাপ ওঠানামার কারণ হতে পারে।
 - **কখন nap এড়িয়ে চলবেন:** আপনার যদি দীর্ঘস্থায়ী **chronic insomnia** (রাতে ঘুম আসতে বা ধরে রাখতে দীর্ঘমেয়াদি সমস্যা) থাকে, তবে দিনের ঘুম এড়িয়ে চলাই ভালো, যাতে রাতে পর্যাপ্ত Process S তৈরি হয় (যদি না গাড়ি চালানোর মতো তাৎক্ষণিক নিরাপত্তার প্রয়োজনে স্বল্প ঘুম অপরিহার্য হয়)।
 
@@ -107,7 +113,7 @@ Loughborough University এর গবেষক **Louise Reyner এবং Jim Hor
 *(Coffee nap কেবল দুপুরের প্রথম ভাগেই সীমিত রাখুন; ঘুমানোর 8 থেকে 10 ঘণ্টার মধ্যে caffeine গ্রহণ করলে রাতের N3 slow-wave sleep ক্ষতিগ্রস্ত হতে পারে।)*
 
 ### 4. ভঙ্গি ও পরিবেশ ঠিক রাখুন
-- **10 থেকে 20 মিনিটের power nap এর জন্য:** পুরোপুরি সমতল বিছানার বদলে কিছুটা হেলানো ভঙ্গিতে (যেমন `daytime_napping_is_amazing.png` চিত্রে sofa-তে বা *Family Chiropractic Plus* নিবন্ধে উল্লেখিত হেলানো car seat এ) বিশ্রাম নিলে N1/N2 ধাপে তন্দ্রা আসা সহজ হয় এবং খুব গভীর N3 ঘুমে ডুবে যাওয়া কমে।
+- **10 থেকে 20 মিনিটের power nap এর জন্য:** পুরোপুরি সমতল বিছানার বদলে sofa-তে (যেমন `daytime_napping_is_amazing_bangla.jpeg` চিত্রে দেখানো হয়েছে) অথবা কিছুটা হেলানো ভঙ্গিতে (যেমন *Family Chiropractic Plus* নিবন্ধে উল্লেখিত হেলানো car seat এ) বিশ্রাম নিলে N1/N2 ধাপে তন্দ্রা আসা সহজ হয় এবং খুব গভীর N3 ঘুমে ডুবে যাওয়া কমে।
 - **90 মিনিটের পূর্ণ চক্রের জন্য:** শান্ত, অন্ধকার ও ঠান্ডা ঘর, প্রয়োজনে eye mask এবং phone-এ Do Not Disturb চালু রাখুন যাতে N3 ও REM নিরবচ্ছিন্নভাবে সম্পন্ন হয়।
 - **সবসময় timer ব্যবহার করুন:** দুপুরের ক্লান্তির মধ্যে নিজের ওপর ভরসা করে রাখলে সহজেই ঘুম 45 মিনিট ছাড়িয়ে যেতে পারে।
 
@@ -120,8 +126,8 @@ Loughborough University এর গবেষক **Louise Reyner এবং Jim Hor
 
 ## তথ্যসূত্র (References)
 - [Why Daytime Napping is Amazing for YOU! - Family Chiropractic Plus](https://www.familychiroplus.com/why-daytime-napping-is-amazing-for-you)
-- [NASA Technical Memorandum 108839 (Rosekind et al., 1994): Effects of Planned Cockpit Rest on Crew Performance and Alertness in Long-Haul Operations - NASA NTRS](https://ntrs.nasa.gov/)
-- [Suppression of sleepiness in drivers: combination of caffeine with a short nap (Reyner & Horne, 1997, *Psychophysiology* via PubMed)](https://pubmed.ncbi.nlm.nih.gov/9402801/)
+- [NASA Technical Memorandum 108839 (Rosekind et al., 1994): Effects of Planned Cockpit Rest on Crew Performance and Alertness in Long-Haul Operations - NASA NTRS](https://ntrs.nasa.gov/citations/19950006379)
+- [Suppression of sleepiness in drivers: combination of caffeine with a short nap (Reyner & Horne, 1997, *Psychophysiology* via PubMed)](https://pubmed.ncbi.nlm.nih.gov/9401427/)
 - [Sleep - Wikipedia](https://en.wikipedia.org/wiki/Sleep)
 - [Nap - Wikipedia](https://en.wikipedia.org/wiki/Nap)
 - [Sleep inertia - Wikipedia](https://en.wikipedia.org/wiki/Sleep_inertia)

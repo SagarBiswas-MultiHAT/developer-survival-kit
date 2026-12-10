@@ -96,7 +96,8 @@ developer-survival-kit/
 ├── SEO_guide/
 │   └── linkedin_global_virality_guide.md
 ├── assets/
-│   ├── daytime_napping_is_amazing.png
+│   ├── daytime_napping_is_amazing.webp
+│   ├── daytime_napping_is_amazing_bangla.jpeg
 │   ├── sleep_hypnogram.png
 │   ├── spaced-repetition.png
 │   └── spaced-repetition.py
@@ -181,7 +182,8 @@ All research guides, bilingual translations, execution routines, visual assets, 
 | [assets/spaced-repetition.py](./assets/spaced-repetition.py) | Python Script (Matplotlib) | `spaced_repetition_guide.md` | Reproducible script generating the 300 DPI forgetting curve with mathematical & text-overlap verification |
 | [assets/spaced-repetition.png](./assets/spaced-repetition.png) | Visual Reference (PNG) | `spaced_repetition_guide.md` | 30-day Ebbinghaus forgetting curve diagram showing active retention (100% to 70%) vs unreviewed decay trajectories |
 | [assets/sleep_hypnogram.png](./assets/sleep_hypnogram.png) | Visual Reference (PNG) | `sleep_hypnogram.md` | Nocturnal sleep architecture schematic showing Awakening, REM, N1-N3 stages, SOL, SWS threshold, and brief awakenings |
-| [assets/daytime_napping_is_amazing.png](./assets/daytime_napping_is_amazing.png) | Infographic (PNG) | `daytime_napping.md` | Visual "How Long to Nap" framework comparing 10-20, 30, 60, and 90-minute daytime naps |
+| [assets/daytime_napping_is_amazing.webp](./assets/daytime_napping_is_amazing.webp) | Infographic (WebP) | `daytime_napping.md` | Visual "How Long to Nap" framework comparing 10-20, 30, 60, and 90-minute daytime naps |
+| [assets/daytime_napping_is_amazing_bangla.jpeg](./assets/daytime_napping_is_amazing_bangla.jpeg) | Infographic (JPEG) | `daytime_napping_bangla.md` | বাংলায় "দিনের বেলা কতক্ষণ ঘুমাবেন" (How Long to Nap) চিত্রভিত্তিক কাঠামো (10-20, 30, 60 ও 90 মিনিটের nap তুলনা) |
 
 ### 🛡️ Root & `.github/` (Licensing, Funding & Governance)
 
@@ -235,7 +237,7 @@ flowchart TD
     CPR --> F_Nap["⚡ <code>daytime_napping.md</code><br/>▪ 10-90 Min Naps & 20-Min Coffee Nap<br/>▪ + <code>bangla/daytime_napping_bangla.md</code>"]
 
     %% assets Branch
-    Assets --> F_Assets["🖼️ <code>spaced-repetition.py</code> & <code>.png</code><br/>▪ <code>sleep_hypnogram.png</code><br/>▪ <code>daytime_napping_is_amazing.png</code>"]
+    Assets --> F_Assets["🖼️ <code>spaced-repetition.py</code> & <code>.png</code><br/>▪ <code>sleep_hypnogram.png</code><br/>▪ <code>daytime_napping_is_amazing.webp</code> & <code>_bangla.jpeg</code>"]
 
     %% Root & .github Governance Branch
     Gov --> F_Licenses["⚖️ <code>LICENSE</code> (MIT) & <code>LICENSE-DOCS</code> (CC BY-SA 4.0)"]
@@ -407,7 +409,7 @@ Without active reinforcement, unreviewed memory drops to `70%` in 1 day and `8.2
 * **Why Cutting Late Sleep Destroys REM:** In the hypnogram's 4-cycle layout, Cycles 1-2 hold **100% of SWS**, whereas Cycles 3-4 hold **~74% of total REM**, meaning trimming an 8-hour night down to 5.5-6 hours disproportionately strips out REM sleep needed for debugging, procedural skills, and creative synthesis.
 
 #### 7C. Daytime Napping Science & Practical Protocol
-*Files:* [`daytime_napping.md`](./dead_brain's_CPR/daytime_napping.md) (English) • [`daytime_napping_bangla.md`](./dead_brain's_CPR/bangla/daytime_napping_bangla.md) (বাংলা) • [`assets/daytime_napping_is_amazing.png`](./assets/daytime_napping_is_amazing.png)
+*Files:* [`daytime_napping.md`](./dead_brain's_CPR/daytime_napping.md) (English) • [`daytime_napping_bangla.md`](./dead_brain's_CPR/bangla/daytime_napping_bangla.md) (বাংলা) • [`assets/daytime_napping_is_amazing.webp`](./assets/daytime_napping_is_amazing.webp) • [`assets/daytime_napping_is_amazing_bangla.jpeg`](./assets/daytime_napping_is_amazing_bangla.jpeg)
 
 * **Four Nap Durations Benchmarked:** Compares `10 to 20 min` power naps (`N1`/early `N2`, minimal inertia), `30 min` (the `N3` sleep inertia trap), `60 min` (declarative memory SWS with 30-60+ min grogginess), and `90 min` (full `N1 -> N2 -> N3 -> REM` cycle for procedural memory and creativity), accounting for `5 to 10 min` sleep-onset buffers.
 * **Empirical Research & The 20-Minute Coffee Nap:** Covers the 1994 NASA Ames pilot study (`TM 108839`: ~25.8 min rest yielded +34% task performance and +54% physiological alertness) and the Reyner & Horne (1997) coffee nap protocol (cutting simulator driving incidents to 9% of placebo levels vs. 34% with caffeine alone).
